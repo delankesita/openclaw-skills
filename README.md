@@ -1,77 +1,51 @@
 # OpenClaw Skills Collection
 
-我的 OpenClaw 技能集合，包含多个实用工具。
+我的 OpenClaw 技能集合，包含 12+ 实用工具。
 
 ## 📦 技能列表
 
-| 技能 | 说明 | 状态 |
-|------|------|------|
-| [wewrite-toolkit](./skills/wewrite-toolkit) | 公众号文章推送 | ✅ |
-| [zhihu-publisher](https://github.com/delankesita/zhihu-publisher) | 知乎文章自动发布 | ✅ 独立仓库 |
-| [feedgrab](./skills/feedgrab) | 多平台内容抓取 | ✅ |
-| [stock-analysis](./skills/stock-analysis) | 股票分析 | ✅ |
-| [hot-tracker](./skills/hot-tracker) | 热点追踪 | ✅ |
-| [scrapling](./skills/scrapling) | 网页抓取 | ✅ |
+### 内容创作
+
+| 技能 | 说明 |
+|------|------|
+| [wewrite-toolkit](./skills/wewrite-toolkit) | 公众号文章全流程工具（热点抓取→写作→推送） |
+| [zhihu-publisher](https://github.com/delankesita/zhihu-publisher) | 知乎文章自动发布（独立仓库） |
+| [long-novel](./skills/long-novel) | 长篇网文写作 |
+| [short-story](./skills/short-story) | 短篇故事创作 |
+| [manhua-creation](./skills/manhua-creation) | 漫剧创作 |
+
+### 数据分析
+
+| 技能 | 说明 |
+|------|------|
+| [stock-analysis](./skills/stock-analysis) | 股票分析助手 |
+| [ecommerce-analysis](./skills/ecommerce-analysis) | 电商数据分析 |
+| [ecommerce-flow](./skills/ecommerce-flow) | 表格流电商运营 |
+| [hot-tracker](./skills/hot-tracker) | 自媒体热点追踪器 |
+
+### 营销工具
+
+| 技能 | 说明 |
+|------|------|
+| [marketing-geo](./skills/marketing-geo) | 营销 GEO（SEO/SEM/GEO） |
+| [digital-avatar](./skills/digital-avatar) | 数字人带货定制脚本 |
+
+### 内容抓取
+
+| 技能 | 说明 |
+|------|------|
+| [feedgrab](./skills/feedgrab) | 多平台内容抓取（7+平台） |
+| [scrapling](./skills/scrapling) | 高性能爬虫（反检测） |
 
 ## 🚀 安装使用
-
-将技能目录复制到 OpenClaw 的 skills 目录：
 
 ```bash
 # 克隆仓库
 git clone https://github.com/delankesita/openclaw-skills.git
 
-# 复制需要的技能
+# 复制需要的技能到 OpenClaw
 cp -r openclaw-skills/skills/* /path/to/openclaw/workspace/skills/
 ```
-
-## 📖 各技能说明
-
-### wewrite-toolkit
-
-公众号文章全流程工具，支持：
-- 热点抓取（微博/头条/百度）
-- AI 写作
-- 封面生成
-- 推送草稿箱
-
-### zhihu-publisher
-
-知乎文章自动发布，支持：
-- pip install 安装
-- 热点抓取 + 自动写作
-- 图片上传 + 发布
-
-**独立仓库**: https://github.com/delankesita/zhihu-publisher
-
-### feedgrab
-
-多平台内容抓取：
-- 微信公众号
-- 知乎专栏
-- 小红书
-- 微博
-
-### stock-analysis
-
-股票分析工具：
-- 实时行情
-- 技术指标
-- AI 分析报告
-
-### hot-tracker
-
-热点追踪：
-- 多平台热搜聚合
-- 热点趋势分析
-- 定时推送
-
-### scrapling
-
-网页抓取：
-- 动态渲染
-- 反爬处理
-- 结构化提取
 
 ## 📄 License
 
